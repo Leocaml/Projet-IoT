@@ -4,8 +4,7 @@ import os
 #Fonction pour savoir si c'est une vraie borne ou un mobile
 def verif_mac_fixe(mac):
     try:
-        premier_bout = int(mac.split(':')[0], 16) # On prend le premier bout de la MAC (ex: "AA") et on le convertit en chiffre
-                                                  # Si le bit LAA est à 0, c'est une borne fixe (adresse universelle)
+        premier_bout = int(mac.split(':')[0], 16) 
         return (premier_bout & 2) == 0
     except:
         return False
