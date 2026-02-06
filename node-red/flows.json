@@ -1,0 +1,34 @@
+[
+    {
+        "id": "map_node",
+        "type": "worldmap",
+        "z": "flow_final",
+        "name": "Carte Jussieu",
+        "lat": "48.8471",
+        "lon": "2.3574",
+        "zoom": "17",
+        "layer": "OSMC",
+        "cluster": "",
+        "maxage": "",
+        "hiderightclick": "false",
+        "coords": "none",
+        "path": "",
+        "overlist": "DR,CO,RA,DN,HM",
+        "maplist": "OSMG,OSMC,EsriC,EsriS,EsriT,EsriO,EsriDG,NatGeo,UKOS,OpTop",
+        "mapname": "",
+        "mapurl": "",
+        "mapopt": "",
+        "mapwms": false,
+        "x": 630,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "5ddc6378e7cbc7fb",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-web-worldmap": "5.5.6"
+        }
+    }
+]
