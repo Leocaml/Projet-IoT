@@ -1,5 +1,5 @@
 
-# Tracker WiFi - Geolocalisation LoRaWAN
+# Mini-Projet : Géolocalisation à partir du WiFi Sniffing avec LoRaWAN
 
 Solution de localisation sans GPS basee sur le scan des bornes WiFi (BSSID) et la transmission via LoRaWAN vers un serveur de calcul.
 
