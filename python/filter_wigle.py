@@ -22,7 +22,7 @@ def nettoyer_donnees_wifi(entree, sortie):
     trucs_a_virer = [                                         # 2. Liste de mots-clés pour virer les smartphones et les voitures
         'iPhone', 'Android', 'Galaxy', 'Huawei', 'Smartphone',
         'Audi', 'BMW', 'Toyota', 'Mercedes',
-        'ESP32', 'HP-', 'DESKTOP-', 'LAPTOP-'
+        'ESP32', 'HP-', 'DESKTOP-', 'LAPTOP-', 'hotspot'
     ]
     pattern = '|'.join(trucs_a_virer)
     df = df[~df['Nom du réseau (SSID)'].str.contains(pattern, na=False, case=False)]
