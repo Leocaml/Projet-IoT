@@ -7,7 +7,7 @@ Solution de localisation sans GPS basee sur le scan des bornes WiFi (BSSID) et l
 
 -   **arduino/**  : Codes pour ESP32 et module LoRa-E5. Le dossier  `lora_wifi_v2`  contient la version finale avec filtrage du bit LAA.
     
--   **nodered/**  : Flux JSON pour l'interface entre TTN et le backend. Inclus le code du Payload Formatter.
+-   **nodered/**  : Flux JSON pour l'interface entre TTN et le backend. 
     
 -   **python/**  : Scripts de traitement de donnees et serveur.
     
